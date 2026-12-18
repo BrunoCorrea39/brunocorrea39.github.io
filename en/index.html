@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bruno Correa Borges Silva · Portfolio</title>
+<meta name="description" content="Portfolio of Bruno Correa Borges Silva, Computer Engineering student at UTFPR (Brazil) looking for a software development internship.">
+<meta property="og:title" content="Bruno Correa Borges Silva · Portfolio">
+<meta property="og:description" content="Portfolio of Bruno Correa Borges Silva, Computer Engineering student at UTFPR (Brazil) looking for a software development internship.">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="pt-BR" href="https://brunocorrea39.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f766e'/><text x='16' y='22' font-family='Georgia' font-size='17' text-anchor='middle' fill='white'>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5f1;--fg:#16181d;--muted:#5d6370;--line:#dddad2;--card:#ffffff;--accent:#0f766e;--accent-soft:#d9efec;--code:#10151c;--code-fg:#d7e3ea;
+--serif:"Fraunces",Georgia,serif;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#101318;--fg:#e8e6e1;--muted:#9aa1ad;--line:#262b33;--card:#161a21;--accent:#3cc7b5;--accent-soft:#163a37;--code:#0b0e12}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-family:var(--mono);font-size:14px;text-decoration:none;letter-spacing:.02em}
+nav{display:flex;gap:20px;font-size:14px}nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--fg)}
+.lang{font-family:var(--mono);font-size:13px;border:1px solid var(--line);padding:4px 10px;border-radius:999px;text-decoration:none}
+@media (max-width:720px){nav .hide-sm{display:none}}
+.hero{padding-top:88px;padding-bottom:56px}
+.kicker{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.06em;text-transform:uppercase;margin:0 0 18px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,7vw,76px);line-height:1.02;letter-spacing:-.02em;margin:0 0 24px;max-width:12ch}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:60ch;margin:0 0 32px}.lead strong{color:var(--fg);font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:8px;border:1px solid var(--line);text-decoration:none;font-size:15px;background:var(--card)}
+.btn.primary{background:var(--fg);color:var(--bg);border-color:var(--fg)}.btn:hover{border-color:var(--fg)}
+.btn svg{width:16px;height:16px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:600;font-size:34px;letter-spacing:-.01em;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 32px;max-width:65ch}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card.featured{grid-column:span 1}
+.vis{aspect-ratio:16/9;background:var(--code);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.vis img{width:100%;height:100%;object-fit:cover;display:block}
+.vis pre{margin:0;padding:18px 22px;font:13px/1.55 var(--mono);color:var(--code-fg);height:100%;overflow:hidden}
+.vis pre .k{color:#7fd8c9}.vis pre .s{color:#e6b673}
+.vis.stats{display:flex;align-items:center;justify-content:space-around;gap:12px;padding:0 20px;background:var(--accent-soft)}
+.stat{text-align:center}.stat b{display:block;font-family:var(--serif);font-size:clamp(30px,4vw,44px);line-height:1;color:var(--accent)}
+.stat span{font-size:13px;color:var(--muted)}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.meta{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
+.card h3{font-family:var(--serif);font-weight:600;font-size:23px;margin:0;line-height:1.2}
+.card p{margin:0}.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}.card li{margin:2px 0}
+.team{font-size:14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tag{font-family:var(--mono);font-size:12px;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.links{display:flex;gap:14px;font-size:14px;padding-top:4px}.links a{color:var(--accent);text-underline-offset:3px}
+.others{margin-top:36px}.others h3{font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:500;margin:0 0 12px}
+.olist{display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px}@media (max-width:820px){.olist{grid-template-columns:1fr}}
+.olist a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.olist a b{font-weight:600}.olist a span{display:block;color:var(--muted);font-size:14px}.olist a:hover b{color:var(--accent)}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}@media (max-width:820px){.skills{grid-template-columns:repeat(2,1fr)}}
+.skills h3{font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:500;margin:0 0 10px}
+.skills ul{list-style:none;margin:0;padding:0}.skills li{padding:3px 0}
+.tl{list-style:none;margin:0;padding:0}.tl li{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+@media (max-width:640px){.tl li{grid-template-columns:1fr;gap:4px}}
+.tl .when{font-family:var(--mono);font-size:13px;color:var(--muted);padding-top:3px}.tl b{display:block;font-weight:600}.tl span{color:var(--muted);font-size:15px}
+.extra{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}@media (max-width:640px){.extra{grid-template-columns:1fr}}
+.extra h3{font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:500;margin:0 0 6px}.extra p{margin:0}
+.contact p{color:var(--muted);margin:0 0 20px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:13px;font-family:var(--mono)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="#">bruno.correa</a><nav><a href="#projects">Projects</a><a href="#skills" class="hide-sm">Skills</a><a href="#background" class="hide-sm">Background</a><a href="#contact">Contact</a></nav><a class="lang" href="../">Português</a></div></header>
+<main>
+<div class="wrap hero">
+<p class="kicker">Computer Engineering · UTFPR, Brazil</p>
+<h1>Bruno Correa Borges Silva</h1>
+<p class="lead">I'm a final-year Computer Engineering student looking for a <strong>software development internship</strong>, ideally remote. I like building complete systems, from the database to the UI, and using data and AI on concrete problems.</p>
+<div class="ctas"><a class="btn primary" href="mailto:brunocbs.silva@gmail.com"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="1.5"/><path d="M2 4l6 5 6-5"/></svg>Email me</a><a class="btn" href="https://github.com/BrunoCorrea39"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a><a class="btn" href="https://www.linkedin.com/in/brunocbsilva"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.17 0h13.66C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.17 1.15H1.17C.52 16 0 15.48 0 14.85zM4.83 13.4V6.17H2.43v7.23zM3.63 5.18c.84 0 1.36-.56 1.36-1.25-.02-.71-.52-1.25-1.34-1.25S2.3 3.22 2.3 3.93c0 .69.52 1.25 1.32 1.25zm2.46 8.22h2.4V9.36c0-.21.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.21.66 1.21 1.63v3.87h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.28 0-1.86.7-2.17 1.2v.03h-.02l.02-.03V6.17h-2.4c.03.68 0 7.23 0 7.23z"/></svg>LinkedIn</a></div>
+</div>
+<section id="projects"><div class="wrap"><h2>Projects</h2><p class="sub">University projects, mostly done in pairs or teams. Each repository says who took part and what my share was.</p>
+<div class="grid">
+<article class="card featured"><div class="vis"><img src="../img/projetai-tutor.jpg" alt="ProjetAí" loading="lazy" style="object-position:top"></div>
+<div class="body"><div class="meta">Web Development · capstone project · 2026</div>
+<h3>ProjetAí</h3>
+<p>Web platform with Kanban boards for school group projects and an AI tutor that guides students with questions instead of handing out answers.</p><ul><li>React 18 + Vite front end and FastAPI REST API backed by PostgreSQL (SQLModel)</li><li>JWT authentication with teacher and student roles; Docker setup</li><li>Tutor built on the Claude API with its own pedagogical instructions</li></ul><div class="team">With Rafael Ribas de Lima</div>
+<div class="tags"><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">JWT</span><span class="tag">LLM</span></div><div class="links"><a href="https://github.com/BrunoCorrea39/ProjetAi">Code ↗</a><a href="https://projetai-utfpr.vercel.app/">Live demo ↗</a></div></div></article>
+<article class="card featured"><div class="vis" aria-hidden="true"><pre><span class="k">[DECLARAR]</span>
+n : <span class="k">INTEGER</span>
+soma : <span class="k">INTEGER</span>
+
+<span class="k">[PROGRAMA]</span>
+<span class="k">LER</span> n
+soma := 0
+<span class="k">ENQTO</span> i &lt;= n
+<span class="k">INICIO</span>
+    soma := soma + i
+    i := i + 1
+<span class="k">FINAL</span>
+<span class="k">IMPRIMIR</span> soma</pre></div>
+<div class="body"><div class="meta">Compilers · 2025</div>
+<h3>GYH compiler</h3>
+<p>Compiler for a teaching language (GYH) that emits C, written in Java with ANTLR 4 and covering all four phases: lexing, parsing, semantic analysis and code generation.</p><ul><li>Symbol table and type checking with line-level error messages</li><li>Emits C that compiles with gcc; an automatic tester runs the example folder</li></ul><div class="team">Pair project</div>
+<div class="tags"><span class="tag">Java</span><span class="tag">ANTLR 4</span><span class="tag">C</span></div><div class="links"><a href="https://github.com/BrunoCorrea39/compilador-gyh">Code ↗</a></div></div></article>
+<article class="card featured"><div class="vis stats"><div class="stat"><b>1,596</b><span>packages</span></div><div class="stat"><b>2,591</b><span>unique CVEs</span></div><div class="stat"><b>4×</b><span>more fragile under attack</span></div></div>
+<div class="body"><div class="meta">Network Science · 2026</div>
+<h3>PyPI dependency resilience</h3>
+<p>Analysis of the dependency network of the most downloaded PyPI packages: which packages hold the ecosystem up and how failures cascade.</p><ul><li>Reproducible data collection with PEP 503 normalisation and OSV.dev vulnerabilities</li><li>Targeted-attack and random-failure simulations, null models and community detection</li></ul><div class="team">With Pedro Henrique Vogt Verolla (hosted on his account)</div>
+<div class="tags"><span class="tag">Python</span><span class="tag">NetworkX</span><span class="tag">Graphs</span></div><div class="links"><a href="https://github.com/PhilZeraNTC/projetoCienciaDasRedes">Code ↗</a></div></div></article>
+<article class="card featured"><div class="vis"><img src="../img/cyclevision.jpg" alt="CycleVision" loading="lazy" style="object-position:center"></div>
+<div class="body"><div class="meta">Digital Image Processing · 2026</div>
+<h3>CycleVision</h3>
+<p>Counts the work cycles of an industrial robot arm from video by classifying the robot&#x27;s pose frame by frame.</p><ul><li>Fine-tuned YOLOv8n-cls classifier with OpenCV preprocessing</li><li>Counted 21 of 21 cycles correctly on CPU only</li></ul><div class="team">With Rafael Ribas de Lima</div>
+<div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">YOLOv8</span></div><div class="links"><a href="https://github.com/BrunoCorrea39/cyclevision-yolo">Code ↗</a></div></div></article>
+<article class="card"><div class="vis stats"><div class="stat"><b>67.9%</b><span>test accuracy</span></div><div class="stat"><b>60%</b><span>at Paris Masters</span></div></div>
+<div class="body"><div class="meta">Intelligent Systems · 2025</div>
+<h3>Tennis match prediction</h3>
+<p>XGBoost model that predicts ATP match winners from ELO ratings and time-based stats, tested on a simulation of the 2025 Paris Masters.</p><ul><li>67.9% test accuracy; 60% on the simulated tournament matches</li><li>Built on an open-source pipeline we adapted; the simulation is our own</li></ul><div class="team">With Thomaz Maldonado Bonfim</div>
+<div class="tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">pandas</span></div><div class="links"><a href="https://github.com/BrunoCorrea39/tennis-prediction-xgboost">Code ↗</a></div></div></article>
+<article class="card"><div class="vis stats"><div class="stat"><b>0.87</b><span>validation F1</span></div></div>
+<div class="body"><div class="meta">Network Science · 2026</div>
+<h3>Link prediction (Yelp)</h3>
+<p>Predicts new links in a mobility network of Pittsburgh businesses using topological metrics, geographic distance and LightGBM.</p><ul><li>0.87 F1 on validation</li><li>Three strategies compared and documented</li></ul><div class="team">With Pedro Henrique Vogt Verolla</div>
+<div class="tags"><span class="tag">Python</span><span class="tag">NetworkX</span><span class="tag">LightGBM</span></div><div class="links"><a href="https://github.com/BrunoCorrea39/link-prediction-yelp-pittsburgh">Code ↗</a></div></div></article>
+<article class="card"><div class="vis"><img src="../img/escolinha.jpg" alt="Gestão de escolinha de futebol" loading="lazy" style="object-position:center;object-fit:contain;background:#fff"></div>
+<div class="body"><div class="meta">Software Engineering · 2025</div>
+<h3>Football school manager</h3>
+<p>Desktop app for youth football schools: students, classes, attendance, evaluations and notices, built over a semester from user stories.</p><ul><li>MVC with Repository (my part), Observer and Singleton</li><li>JUnit 5 tests and test-driven development</li></ul><div class="team">With João Lucas and Guilherme Alves Silva</div>
+<div class="tags"><span class="tag">Java 21</span><span class="tag">Swing</span><span class="tag">JUnit 5</span></div><div class="links"><a href="https://github.com/BrunoCorrea39/escolinha-futebol-java">Code ↗</a></div></div></article>
+<article class="card"><div class="vis"><img src="../img/bi-chatbot.jpg" alt="Chatbot de BI com RAG" loading="lazy" style="object-position:bottom"></div>
+<div class="body"><div class="meta">Distributed Systems · 2026</div>
+<h3>BI chatbot with RAG</h3>
+<p>BI app on Oracle APEX with an LLM chatbot that answers questions about sales data, with context built from SQL queries.</p><ul><li>SQL aggregation so the data fits the model&#x27;s context window</li></ul><div class="team">Solo project</div>
+<div class="tags"><span class="tag">Oracle APEX</span><span class="tag">SQL</span><span class="tag">RAG</span></div><div class="links"><a href="https://github.com/BrunoCorrea39/bi-chatbot-rag-oracle-apex">Code ↗</a></div></div></article>
+</div>
+<div class="others"><h3>Also built</h3><div class="olist"><a href="https://github.com/LK-DTR/TrabFinal-EngSoftware"><b>Practice exam platform ↗</b><span>Team project: I built the React front end (login, exams, questions and history).</span></a><a href="https://github.com/BrunoCorrea39/secure-file-transfer-aes"><b>Secure file transfer ↗</b><span>Diffie-Hellman, AES-CBC and SHA-256 over TCP sockets, in Python.</span></a><a href="https://github.com/BrunoCorrea39/network-security-lab-pfsense"><b>Network security lab ↗</b><span>pfSense with a DMZ, Nginx as a WAF and centralised logs in Graylog.</span></a><a href="https://github.com/BrunoCorrea39/projetos-embarcados-arduino"><b>Embedded projects ↗</b><span>Bomb-defusal game with FreeRTOS and I2C, clock radio and car dashboard (C++).</span></a><a href="https://github.com/BrunoCorrea39/jogo-reflexo-fpga-vhdl"><b>Reaction game on FPGA ↗</b><span>State machine and LFSR in VHDL on a DE10-Lite board.</span></a></div></div>
+</div></section>
+<section id="skills"><div class="wrap"><h2>Skills</h2><div class="skills" style="margin-top:24px"><div><h3>Languages</h3><ul><li>Python</li><li>Java</li><li>JavaScript</li><li>C/C++</li><li>SQL</li><li>VHDL</li></ul></div><div><h3>Web &amp; back end</h3><ul><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLModel</li><li>JWT</li><li>Docker</li><li>REST</li></ul></div><div><h3>Data &amp; AI</h3><ul><li>pandas</li><li>scikit-learn</li><li>XGBoost</li><li>LightGBM</li><li>NetworkX</li><li>OpenCV</li><li>YOLOv8</li><li>LLM APIs</li></ul></div><div><h3>Tools</h3><ul><li>Git/GitHub</li><li>Linux</li><li>JUnit 5</li><li>ANTLR 4</li><li>Arduino/FreeRTOS</li><li>Quartus</li><li>pfSense</li></ul></div></div></div></section>
+<section id="background"><div class="wrap"><h2>Background</h2><ul class="tl" style="margin-top:16px"><li><div class="when">2022 – 2027 (exp.)</div><div><b>B.Eng. in Computer Engineering</b><span>UTFPR (Federal University of Technology – Paraná), Apucarana campus</span></div></li><li><div class="when">2023 – 2024</div><div><b>Marketing &amp; Communications member</b><span>Computer Engineering Student Association. Social media, liaison between students and faculty, and logistics for the Latinoware 2024 delegation.</span></div></li><li><div class="when">Nov 2021 – Feb 2022</div><div><b>Engineering intern</b><span>Greylogix Brasil. Supported engineers on automation projects, client and supplier contact, and AutoCAD drawing reviews.</span></div></li><li><div class="when">until 2021</div><div><b>Electronics technician (integrated high school)</b><span>UTFPR</span></div></li></ul>
+<div class="extra"><div><h3>Languages</h3><p>Portuguese (native) · English (advanced) · German (basic)</p></div><div><h3>Events</h3><p>Computer on the Beach 2026 · Latinoware 2024</p></div></div></div></section>
+<section id="contact" class="contact"><div class="wrap"><h2>Contact</h2><p>If you have an opening or want to talk about a project, drop me a line.</p>
+<div class="ctas"><a class="btn primary" href="mailto:brunocbs.silva@gmail.com"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="1.5"/><path d="M2 4l6 5 6-5"/></svg>brunocbs.silva@gmail.com</a><a class="btn" href="https://github.com/BrunoCorrea39"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>github.com/BrunoCorrea39</a><a class="btn" href="https://www.linkedin.com/in/brunocbsilva"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.17 0h13.66C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.17 1.15H1.17C.52 16 0 15.48 0 14.85zM4.83 13.4V6.17H2.43v7.23zM3.63 5.18c.84 0 1.36-.56 1.36-1.25-.02-.71-.52-1.25-1.34-1.25S2.3 3.22 2.3 3.93c0 .69.52 1.25 1.32 1.25zm2.46 8.22h2.4V9.36c0-.21.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.21.66 1.21 1.63v3.87h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.28 0-1.86.7-2.17 1.2v.03h-.02l.02-.03V6.17h-2.4c.03.68 0 7.23 0 7.23z"/></svg>LinkedIn</a></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Bruno Correa Borges Silva · Hand-made, hosted on GitHub Pages.</div></footer>
+</body></html>
